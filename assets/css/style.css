@@ -1,0 +1,136 @@
+* {
+    margin: 10px;
+    padding: 5px;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "New Rocker", system-ui;
+    background-color: beige;
+    color: red;
+    line-height: 1.5;
+}
+
+.new-rocker-regular {
+  font-family: "New Rocker", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+main {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+section {
+    margin: 3rem 0;
+}
+
+h1, h2, h3 {
+    margin-bottom: 1rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.header {
+    background: #000;
+    backdrop-filter: blur(8px);
+    top: 0;
+    padding: 1rem 0;
+    border-bottom: 2px solid red;
+}
+
+.media_grid {
+    display: grid;
+    grid-template-columns:  repeat(aouto-fill);
+    gap: 1rem;
+}
+
+.media_grid img {
+    height: 200px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+
+/* Puedes usar esto si quieres centrar contenido */
+/* .container {
+    margin: 0 auto;
+} */
+
+
+@media (max-width: 768px) {
+
+    body {
+        font-size: 14px;
+    }
+
+    main {
+        width: 95%;
+    }
+
+    section {
+        margin: 2rem 0;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav {
+        display: none;
+        width: 100%;
+        order: 3;
+    }
+
+    .nav.show {
+        display: block;
+    }
+
+    .nav_list {
+        flex-direction: column;
+        align-items: center;
+        gap: 1rem;
+        margin-top: 1rem;
+    }
+
+    .hero_overlay h2 {
+        font-size: 2rem;
+    }
+
+    .about_content {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    
+
+    
+
+    /* Hint clave */
+    /* piensa en:
+       - menús colapsables
+       - layouts en columna
+       - imágenes adaptativas
+    */
+}
